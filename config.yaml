@@ -1,0 +1,5 @@
+# MLOps Task 0 - run configuration
+# Required fields (validated at startup): seed, window, version
+seed: 42
+window: 5
+version: "v1"

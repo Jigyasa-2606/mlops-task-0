@@ -1,0 +1,10 @@
+2026-06-02T11:06:59+0530 | INFO | Job start | input=data.csv | config=config.yaml | output=metrics.json
+2026-06-02T11:06:59+0530 | INFO | Config loaded and validated: seed=42, window=5, version=v1
+2026-06-02T11:06:59+0530 | INFO | Random seed set: numpy.random.seed(42)
+2026-06-02T11:06:59+0530 | INFO | Loaded dataset: rows=10000, columns=['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-06-02T11:06:59+0530 | INFO | Computing rolling mean on `close` with window=5
+2026-06-02T11:06:59+0530 | INFO | Generating binary signal (close > rolling_mean -> 1, else 0; rows with NaN rolling_mean -> 0)
+2026-06-02T11:06:59+0530 | INFO | Rolling mean produced 4 warm-up NaN row(s) (first window-1); their signal forced to 0
+2026-06-02T11:06:59+0530 | INFO | Metrics summary: rows_processed=10000, signal_rate=0.4989, latency_ms=10
+2026-06-02T11:06:59+0530 | INFO | Wrote metrics file: metrics.json
+2026-06-02T11:06:59+0530 | INFO | Job end | status=success
